@@ -4,7 +4,7 @@ Landing page for Humboldt Home Buyers (Eureka, CA). Plain HTML, no build step: o
 
 | File | What it is |
 |---|---|
-| `index.html` | The whole page: text, styles and lead form |
+| `index.html` | The whole page: text, styles, lead form and the before/after scroll scene |
 | `images/` | Logo and project photos |
 | `lead-form.gs` | Google Apps Script that saves leads to a Google Sheet and emails them |
 | `SETUP.md` | How to connect the lead form |
